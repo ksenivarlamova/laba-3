@@ -1,0 +1,16 @@
+C:\Users\Ксения\Desktop\проекты с#\Lab3\bin\Debug\net11.0\Lab3.exe
+C:\Users\Ксения\Desktop\проекты с#\Lab3\bin\Debug\net11.0\Lab3.deps.json
+C:\Users\Ксения\Desktop\проекты с#\Lab3\bin\Debug\net11.0\Lab3.runtimeconfig.json
+C:\Users\Ксения\Desktop\проекты с#\Lab3\bin\Debug\net11.0\Lab3.runtimeconfig.dev.json
+C:\Users\Ксения\Desktop\проекты с#\Lab3\bin\Debug\net11.0\Lab3.dll
+C:\Users\Ксения\Desktop\проекты с#\Lab3\bin\Debug\net11.0\Lab3.pdb
+C:\Users\Ксения\Desktop\проекты с#\Lab3\obj\Debug\net11.0\Lab3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ксения\Desktop\проекты с#\Lab3\obj\Debug\net11.0\Lab3.AssemblyInfoInputs.cache
+C:\Users\Ксения\Desktop\проекты с#\Lab3\obj\Debug\net11.0\Lab3.AssemblyInfo.cs
+C:\Users\Ксения\Desktop\проекты с#\Lab3\obj\Debug\net11.0\Lab3.csproj.CoreCompileInputs.cache
+C:\Users\Ксения\Desktop\проекты с#\Lab3\obj\Debug\net11.0\Lab3.dll
+C:\Users\Ксения\Desktop\проекты с#\Lab3\obj\Debug\net11.0\refint\Lab3.dll
+C:\Users\Ксения\Desktop\проекты с#\Lab3\obj\Debug\net11.0\Lab3.pdb
+C:\Users\Ксения\Desktop\проекты с#\Lab3\obj\Debug\net11.0\Lab3.genruntimeconfig.cache
+C:\Users\Ксения\Desktop\проекты с#\Lab3\obj\Debug\net11.0\ref\Lab3.dll
+C:\Users\Ксения\Desktop\проекты с#\Lab3\obj\Debug\net11.0\Lab3.csproj.Up2Date
